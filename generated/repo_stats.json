@@ -9046,7 +9046,7 @@
   },
   "LeafS825/stats": {
     "stars": 0,
-    "clones": 1813,
+    "clones": 1822,
     "views": 3,
     "history": {
       "2025-12-06": {
@@ -10818,10 +10818,15 @@
         "stars": 0,
         "clones": 9,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 9,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 129,
+    "last_clones": 138,
     "last_views": 0
   },
   "LeafS825/LeafS825": {
@@ -12595,6 +12600,11 @@
         "views": 0
       },
       "2026-11-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-11-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -14378,10 +14388,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 5,
-    "last_clones": 54,
+    "last_clones": 53,
     "last_views": 3
   },
   "LeafS825/SecRandom-Hub111": {
@@ -16155,6 +16170,11 @@
         "views": 0
       },
       "2026-11-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-11-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -17938,6 +17958,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -17946,7 +17971,7 @@
   },
   "SECTL/SecStore-apply": {
     "stars": 2,
-    "clones": 86,
+    "clones": 87,
     "views": 36,
     "history": {
       "2025-12-06": {
@@ -19718,10 +19743,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 1,
+        "views": 0
       }
     },
     "last_stars": 1,
-    "last_clones": 2,
+    "last_clones": 3,
     "last_views": 0
   },
   "Cyrene2008/Cyrene-QwenTTS-GUI-Docs": {
@@ -21133,11 +21163,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 11,
     "last_clones": 13,
-    "last_views": 2
+    "last_views": 0
   },
   "LeafS825/SecRandom-lutter": {
     "stars": 2,
@@ -21336,7 +21371,7 @@
   },
   "LeafS825/leafs_pages": {
     "stars": 0,
-    "clones": 152,
+    "clones": 154,
     "views": 0,
     "history": {
       "2026-03-22": {
@@ -22578,10 +22613,15 @@
         "stars": 0,
         "clones": 2,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 2,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 21,
+    "last_clones": 23,
     "last_views": 0
   },
   "SECTL/SecRandom-Lite": {
@@ -23763,10 +23803,15 @@
         "stars": 0,
         "clones": 17,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 5,
-    "last_clones": 74,
+    "last_clones": 66,
     "last_views": 5
   },
   "LeafS825/LeafBridge": {
@@ -24618,6 +24663,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -24761,7 +24811,7 @@
   },
   "Cyrene2008/CyreneNameRoller-Docs": {
     "stars": 7,
-    "clones": 174,
+    "clones": 205,
     "views": 6,
     "history": {
       "2026-07-10": {
@@ -25453,10 +25503,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 31,
+        "views": 0
       }
     },
     "last_stars": 7,
-    "last_clones": 5,
+    "last_clones": 36,
     "last_views": 0
   },
   "LeafS825/token-monitor-hub": {
@@ -26148,6 +26203,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -26156,7 +26216,7 @@
   },
   "Cyrene2008/StarCyreneHomePage": {
     "stars": 1,
-    "clones": 52,
+    "clones": 83,
     "views": 1,
     "history": {
       "2026-08-01": {
@@ -26738,15 +26798,20 @@
         "stars": 0,
         "clones": 2,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 31,
+        "views": 0
       }
     },
     "last_stars": 1,
-    "last_clones": 2,
+    "last_clones": 33,
     "last_views": 0
   },
   "Cyrene2008/CyreneCompass": {
     "stars": 11,
-    "clones": 766,
+    "clones": 771,
     "views": 89,
     "history": {
       "2026-08-03": {
@@ -27318,15 +27383,20 @@
         "stars": 0,
         "clones": 21,
         "views": 2
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 5,
+        "views": 0
       }
     },
     "last_stars": 11,
-    "last_clones": 41,
-    "last_views": 8
+    "last_clones": 46,
+    "last_views": 7
   },
   "StarCyrene/CyreneNameRoller": {
     "stars": 11,
-    "clones": 1160,
+    "clones": 1265,
     "views": 164,
     "history": {
       "2026-08-03": {
@@ -27898,11 +27968,16 @@
         "stars": 0,
         "clones": 58,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 105,
+        "views": 0
       }
     },
     "last_stars": 10,
-    "last_clones": 258,
-    "last_views": 22
+    "last_clones": 363,
+    "last_views": 18
   },
   "Cyrene2008/VueFluentWidgets": {
     "stars": 6,
@@ -28445,6 +28520,11 @@
         "views": 0
       },
       "2026-11-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-11-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -29008,10 +29088,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
-    "last_clones": 5,
+    "last_clones": 2,
     "last_views": 0
   },
   "Cyrene2008/CyreneNameRoller-Plugin-Template": {
@@ -29538,6 +29623,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 7,
@@ -29878,10 +29968,15 @@
         "stars": 0,
         "clones": 2,
         "views": 0
+      },
+      "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
     "last_clones": 2,
-    "last_views": 1
+    "last_views": 0
   }
 }
