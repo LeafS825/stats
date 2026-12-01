@@ -9047,7 +9047,7 @@
   "LeafS825/stats": {
     "stars": 0,
     "clones": 1822,
-    "views": 3,
+    "views": 4,
     "history": {
       "2025-12-06": {
         "stars": 0,
@@ -10823,11 +10823,16 @@
         "stars": 0,
         "clones": 9,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 1
       }
     },
     "last_stars": 0,
-    "last_clones": 138,
-    "last_views": 0
+    "last_clones": 137,
+    "last_views": 1
   },
   "LeafS825/LeafS825": {
     "stars": 2,
@@ -12608,6 +12613,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -12616,8 +12626,8 @@
   },
   "SECTL/SecRandom-docs": {
     "stars": 7,
-    "clones": 1473,
-    "views": 675,
+    "clones": 1477,
+    "views": 676,
     "history": {
       "2025-12-06": {
         "stars": 5,
@@ -14393,11 +14403,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 4,
+        "views": 1
       }
     },
     "last_stars": 5,
-    "last_clones": 53,
-    "last_views": 3
+    "last_clones": 57,
+    "last_views": 4
   },
   "LeafS825/SecRandom-Hub111": {
     "stars": 0,
@@ -16175,6 +16190,11 @@
         "views": 0
       },
       "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-01": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -17963,6 +17983,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -17972,7 +17997,7 @@
   "SECTL/SecStore-apply": {
     "stars": 2,
     "clones": 87,
-    "views": 36,
+    "views": 37,
     "history": {
       "2025-12-06": {
         "stars": 2,
@@ -19748,15 +19773,20 @@
         "stars": 0,
         "clones": 1,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 1
       }
     },
     "last_stars": 1,
     "last_clones": 3,
-    "last_views": 0
+    "last_views": 1
   },
   "Cyrene2008/Cyrene-QwenTTS-GUI-Docs": {
     "stars": 11,
-    "clones": 434,
+    "clones": 436,
     "views": 43,
     "history": {
       "2026-02-17": {
@@ -21168,10 +21198,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 2,
+        "views": 0
       }
     },
     "last_stars": 11,
-    "last_clones": 13,
+    "last_clones": 15,
     "last_views": 0
   },
   "LeafS825/SecRandom-lutter": {
@@ -21371,7 +21406,7 @@
   },
   "LeafS825/leafs_pages": {
     "stars": 0,
-    "clones": 154,
+    "clones": 158,
     "views": 0,
     "history": {
       "2026-03-22": {
@@ -22618,16 +22653,21 @@
         "stars": 0,
         "clones": 2,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 4,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 23,
+    "last_clones": 27,
     "last_views": 0
   },
   "SECTL/SecRandom-Lite": {
     "stars": 6,
     "clones": 1110,
-    "views": 111,
+    "views": 113,
     "history": {
       "2026-04-04": {
         "stars": 2,
@@ -23808,11 +23848,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 2
       }
     },
     "last_stars": 5,
     "last_clones": 66,
-    "last_views": 5
+    "last_views": 7
   },
   "LeafS825/LeafBridge": {
     "stars": 1,
@@ -24668,6 +24713,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -24811,7 +24861,7 @@
   },
   "Cyrene2008/CyreneNameRoller-Docs": {
     "stars": 7,
-    "clones": 205,
+    "clones": 241,
     "views": 6,
     "history": {
       "2026-07-10": {
@@ -25508,10 +25558,15 @@
         "stars": 0,
         "clones": 31,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 36,
+        "views": 0
       }
     },
     "last_stars": 7,
-    "last_clones": 36,
+    "last_clones": 72,
     "last_views": 0
   },
   "LeafS825/token-monitor-hub": {
@@ -26208,6 +26263,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -26803,6 +26863,11 @@
         "stars": 0,
         "clones": 31,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -26811,7 +26876,7 @@
   },
   "Cyrene2008/CyreneCompass": {
     "stars": 11,
-    "clones": 771,
+    "clones": 777,
     "views": 89,
     "history": {
       "2026-08-03": {
@@ -27388,16 +27453,21 @@
         "stars": 0,
         "clones": 5,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 6,
+        "views": 0
       }
     },
     "last_stars": 11,
-    "last_clones": 46,
-    "last_views": 7
+    "last_clones": 52,
+    "last_views": 5
   },
   "StarCyrene/CyreneNameRoller": {
     "stars": 11,
-    "clones": 1265,
-    "views": 164,
+    "clones": 1359,
+    "views": 166,
     "history": {
       "2026-08-03": {
         "stars": 4,
@@ -27973,11 +28043,16 @@
         "stars": 0,
         "clones": 105,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 94,
+        "views": 2
       }
     },
     "last_stars": 10,
-    "last_clones": 363,
-    "last_views": 18
+    "last_clones": 457,
+    "last_views": 20
   },
   "Cyrene2008/VueFluentWidgets": {
     "stars": 6,
@@ -28528,10 +28603,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 6,
-    "last_clones": 14,
+    "last_clones": 13,
     "last_views": 2
   },
   "LeafS825/FancyCNR": {
@@ -29093,6 +29173,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
@@ -29101,7 +29186,7 @@
   },
   "Cyrene2008/CyreneNameRoller-Plugin-Template": {
     "stars": 7,
-    "clones": 218,
+    "clones": 220,
     "views": 8,
     "history": {
       "2026-08-13": {
@@ -29628,10 +29713,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-01": {
+        "stars": 0,
+        "clones": 2,
+        "views": 0
       }
     },
     "last_stars": 7,
-    "last_clones": 8,
+    "last_clones": 10,
     "last_views": 0
   },
   "LeafS825/CyQuote_CI_Plugin": {
@@ -29970,6 +30060,11 @@
         "views": 0
       },
       "2026-11-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-01": {
         "stars": 0,
         "clones": 0,
         "views": 0
